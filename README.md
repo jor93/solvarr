@@ -12,9 +12,8 @@ only the template Unraid needs.
 
 ## Install
 
-`templates/solvarr.xml` is the container template. It holds no addresses and no API keys: Solvarr reads them from a
-folder that a separate tool writes and the template mounts read-only. In Unraid's form you fill in only the Discord
-webhook URL.
+`templates/solvarr.xml` is the container template. In Unraid's form you fill in the addresses and API keys of Seerr,
+Radarr and Sonarr, the Ollama address and the Discord webhook URL. Solvarr runs as `99:100` without any capability.
 
 <p align="center"><img src="icons/solvarr.png" alt="Container icon" width="96">&nbsp;&nbsp;&nbsp;<img src="assets/avatar.png" alt="Avatar" width="96"></p>
 <p align="center"><sub>Container icon in Unraid · avatar for its Discord messages</sub></p>
